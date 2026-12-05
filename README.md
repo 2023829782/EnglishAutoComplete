@@ -25,10 +25,10 @@
 > 本软件底层使用了 `keyboard` 库监听全局按键，并调用 Windows API (`SendInput`) 模拟输入，此原理与所有输入法相同。由于个人开源项目未购买代码签名证书，部分杀毒软件（如 360、Windows Defender）极大概率会误报。**这是纯误报**。您可以审查源码后自行编译
 
 本项目使用了英语词频数据，修改自 **Hermit Dave** 创建的 **FrequencyWords** 项目中的 `en_50k.txt` 文件
-(https://github.com/hermitdave/FrequencyWords)。
+https://github.com/hermitdave/FrequencyWords
 
 原始数据依据 **CC BY-SA 4.0** 许可证授权
-(https://creativecommons.org/licenses/by-sa/4.0/)。
+https://creativecommons.org/licenses/by-sa/4.0/
 
 **本项目中的词语文件（如 20K.txt / 50K.txt）均为对该原始数据的修改版本，并非原文件。**
 修改后的数据文件同样依据 **CC BY-SA 4.0** 许可证提供。
