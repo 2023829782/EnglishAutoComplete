@@ -1,12 +1,56 @@
-# 忽略个人配置和词频记录，防止泄露隐私
-data/config.json
-data/learn.json
-
-# 忽略 PyInstaller 打包产生的文件夹和文件，避免仓库过大
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 build/
 dist/
-*.spec
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
 
-# 忽略 Python 运行产生的缓存
-__pycache__/
-*.pyc
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ===== 打包 / 编译产物 =====
+*.spec
+*.exe
+*.pyd
+*.dll
+*.manifest
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+
+# ===== 运行时生成的用户数据（词库文件请保留，不要忽略） =====
+data/config.json
+data/learn.json
+data/typo.json
+data/custom_skin.json
+*.tmp
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== 本地测试 / 临时文件 =====
+test_*.py
+tmp/
+scratch/
