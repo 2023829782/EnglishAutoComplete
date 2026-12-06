@@ -14,7 +14,7 @@
 - **隐私安全**：纯离线运行，不收集任何数据；自动在密码框/敏感输入框禁用。
 - **可定制**：支持自定义词库导入导出、触发延迟、最大候选词数量。
 
-<img width="662" height="732" alt="屏幕截图 2026-11-06 162332" src="https://github.com/user-attachments/assets/dd32c45e-74d7-4587-9792-cfdee489d621" />
+<img width="682" height="852" alt="1" src="https://github.com/user-attachments/assets/649f031c-5002-473a-b5ec-f13001096714" />
 
 ## 普通用户：如何使用？
 
@@ -26,7 +26,7 @@
 > ⚠️ **重要提示：关于杀毒软件误报**
 > 本软件底层使用了 `keyboard` 库监听全局按键，并调用 Windows API (`SendInput`) 模拟输入，该原理与所有输入法相同。由于个人开源项目未购买代码签名证书，部分杀毒软件有可能会误报。**这是纯误报**。您可以审查源码后自行编译。
 
-本项目使用的英语词频数据，修改自 **Hermit Dave** 创建的 **FrequencyWords** 项目中的 `en_50k.txt` 文件
+本项目使用的英语词频数据，修改自 **Hermit Dave** 创建的 **FrequencyWords** 项目中的文件
 https://github.com/hermitdave/FrequencyWords
 
 原始数据依据 **CC BY-SA 4.0** 许可证授权
